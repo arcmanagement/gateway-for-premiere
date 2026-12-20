@@ -369,4 +369,3 @@ Exports never overwrite an existing file. The output extension must match the se
 - [Install a UXP plugin](https://developer.adobe.com/premiere-pro/uxp/plugins/distribution/install/)
 - [UXP Panels and Commands](https://developer.adobe.com/premiere-pro/uxp/plugins/concepts/panels-and-commands/)
 - [Building your first UXP plugin: Invisible plugins](https://developer.adobe.com/premiere-pro/uxp/plugins/)
-- [video-skills Issue #1](https://github.com/arcmanagement/video-skills/issues/1)
